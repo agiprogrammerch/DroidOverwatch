@@ -31,4 +31,4 @@ Thumbs.db
 # Distribution
 dist/
 build/
-*.egg-info/
+*.egg-info/HANDOVER.md
